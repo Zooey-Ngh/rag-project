@@ -1,0 +1,1 @@
+git diff shows changes that have not been staged yet.
