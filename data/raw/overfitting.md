@@ -1,7 +1,7 @@
-# ارزیابی یک مدل یادگیری ماشین
+# Evaluating a House Price Model
 
-فرض کن می‌خواهیم قیمت خانه را از روی مساحت، محله و سن ساختمان پیش‌بینی کنیم. مدل با دیدن نمونه‌هایی که قیمتشان مشخص است، رابطه‌ی بین این ویژگی‌ها و قیمت را یاد می‌گیرد.
+A model learns to predict house prices from features such as floor area, location, and building age.
 
-بخشی از داده‌ها را برای ارزیابی کنار می‌گذاریم و هنگام آموزش به مدل نشان نمی‌دهیم. هدف این است که بدانیم پیش‌بینی مدل برای خانه‌هایی که قبلاً ندیده چقدر به قیمت واقعی نزدیک است.
+We set aside some houses before training. Their sale prices help us check how well the model predicts prices for houses it has not seen before.
 
-اگر خطای مدل روی داده‌های آموزشی کم باشد ولی روی داده‌های جدید خیلی بیشتر شود، این تفاوت می‌تواند نشانه‌ی بیش‌برازش باشد. در این حالت، مدل جزئیات خاص نمونه‌های آموزشی را یاد گرفته که برای پیش‌بینی قیمت خانه‌های دیگر مفید نیستند.
+Low training error and much higher error on unseen data can be a sign of overfitting. The model may have learned patterns that are specific to the training examples.
